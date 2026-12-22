@@ -1,5 +1,12 @@
 # Pet House Puzzle Gemini: Turning 60 Seconds into Care for PetFinder.my
 
+> **Quick Links**
+> - 🎮 **Live Interactive Demo (HTML):** [Play Pet House Puzzle Gemini](./pet_house_puzzle_gemini.html)
+> - 📄 **Presentation Slides (PDF):** [View/Download PDF Deck](./Pet_House_Puzzle_Gemini_Presentation.pdf)
+> - 🎥 **Demo Video (YouTube):** [Watch Walkthrough Video](https://www.youtube.com/watch?v=YOUTUBE_ID)
+
+[![Demo Video Thumbnail](https://img.youtube.com/vi/YOUTUBE_ID/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_ID)
+
 ## 1. Current Diagnosis: Assets, Bottlenecks & Solution
 
 > **Key Takeaway:** A 60-second EN/BM jigsaw pairs a client-side fair recommender with **Gemini API backdrop expansion** to turn non-adopting visits into verified animal care—without altering PetFinder.my’s existing website or database.
