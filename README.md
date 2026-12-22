@@ -5,7 +5,6 @@
 > - 📄 **Presentation Slides (PDF):** [View/Download PDF Deck](./Pet_House_Puzzle_Gemini_Presentation.pdf)
 > - 🎥 **Demo Video (YouTube):** [Watch Walkthrough Video](https://www.youtube.com/watch?v=YOUTUBE_ID)
 
-[![Demo Video Thumbnail](https://img.youtube.com/vi/YOUTUBE_ID/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_ID)
 
 ## 1. Current Diagnosis: Assets, Bottlenecks & Solution
 
