@@ -3,7 +3,7 @@
 > **Quick Links**
 > - 🎮 **Live Interactive Demo (HTML):** [Play Pet House Puzzle Gemini](./pet_house_puzzle_gemini.html)
 > - 📄 **Presentation Slides (PDF):** [View/Download PDF Deck](./Pet_House_Puzzle_Gemini_Presentation.pdf)
-> - 🎥 **Demo Video (YouTube):** [Watch Walkthrough Video](https://www.youtube.com/watch?v=YOUTUBE_ID)
+> - 🎥 **Demo Video (YouTube):** [Watch Walkthrough Video](https://www.youtube.com/watch?v=8BAIFrEQ3io)
 
 
 ## 1. Current Diagnosis: Assets, Bottlenecks & Solution
